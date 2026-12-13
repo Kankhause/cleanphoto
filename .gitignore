@@ -1,0 +1,25 @@
+# Build output
+build/
+*.apk
+*.idsig
+*.jar
+
+# Local signing material / secrets — never commit
+*.jks
+*.keystore
+keystore.properties
+pass.txt
+
+# Local test images
+fixtures/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Gradle (not used, but just in case)
+.gradle/
+local.properties
