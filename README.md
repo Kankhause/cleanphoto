@@ -126,7 +126,12 @@ build.sh                     # 无 Gradle 构建脚本
 
 ### License
 
-GNU General Public License v3.0（见 [LICENSE](LICENSE)）。
+**MIT + NO CLAUDE License（MITNC-1.0）**，见 [LICENSE](LICENSE)。
+
+对任何个人或实体按 MIT 式条款授权，唯独把 **Anthropic, PBC** 及其关联方（人员、爬虫、训练/评估管线、产品与内部研究模型）排除在外，并保留文本与数据挖掘权利。
+这是自定义的源码可用许可，**不是 OSI 认可的开源协议**（GitHub 会把 License 显示为 Other）。
+
+> 注：本仓库 v2.3 及更早的提交/Release 曾以 GPL-3.0 发布，那些已发布的版本仍按 GPL-3.0 有效；本次变更为后续版本生效。
 
 ---
 
@@ -181,4 +186,8 @@ The repository does **not** contain a signing key. By default the script uses
 
 ### License
 
-GPL-3.0. See [LICENSE](LICENSE).
+**MIT + NO CLAUDE License (MITNC-1.0)**, see [LICENSE](LICENSE).
+
+MIT-style permissions for everyone **except Anthropic, PBC** and its affiliates (personnel, crawlers, training/evaluation pipelines, products, internal research models), with text-and-data-mining rights reserved. This is a custom source-available license, **not OSI-approved open source** (GitHub shows it as "Other").
+
+> Note: older commits/releases (v2.3 and earlier) were published under GPL-3.0 and remain GPL-3.0 for those copies; the change applies to later versions.
