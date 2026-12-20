@@ -36,7 +36,7 @@ KEY_ALIAS="${CLEANPHOTO_KEY_ALIAS:-cleanphoto}"
 PASS_FILE="$KEY_DIR/pass.txt"
 BUILD="$APP_DIR/build"
 OUT_DIR="${CLEANPHOTO_OUT_DIR:-}"
-APK_NAME="cleanphoto-2.3.apk"
+APK_NAME="cleanphoto-2.4.apk"
 
 for tool in aapt2 zipalign apksigner; do
   if [ ! -x "$BT/$tool" ]; then
@@ -69,8 +69,8 @@ echo "[2/7] link resources + manifest"
   --java "$BUILD/gen" \
   --min-sdk-version 29 \
   --target-sdk-version 34 \
-  --version-code 14 \
-  --version-name 2.3
+  --version-code 15 \
+  --version-name 2.4
 
 echo "[3/7] compile Java"
 mapfile -t SOURCES < <(find "$APP_DIR/src" "$BUILD/gen" -name '*.java')
